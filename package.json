@@ -30,7 +30,7 @@
 	"homepage": "https://buxapi.com/docs",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/buxapi-org/buxapi-mcp.git"
+		"url": "git+https://github.com/buxapi/buxapi-mcp.git"
 	},
 	"publishConfig": {
 		"access": "public"

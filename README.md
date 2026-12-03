@@ -150,7 +150,7 @@ sign up for. The fee is 0.5% per payment.
 
 - Documentation: [buxapi.com/docs](https://buxapi.com/docs)
 - Store plugins for WooCommerce, PrestaShop and OpenCart: [buxapi.com/plugins](https://buxapi.com/plugins)
-- Source of this server: [github.com/buxapi-org/buxapi-mcp](https://github.com/buxapi-org/buxapi-mcp)
+- Source of this server: [github.com/buxapi/buxapi-mcp](https://github.com/buxapi/buxapi-mcp)
 
 ## License
 
