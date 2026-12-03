@@ -1,0 +1,38 @@
+{
+	"name": "@buxapi/mcp",
+	"version": "1.4.0",
+	"description": "MCP server for the BuxAPI crypto payment API. Gives an AI coding assistant real tools against your wallet: create invoices, read deposits, verify webhook signatures, publish the wallet transparency page.",
+	"type": "module",
+	"bin": {
+		"buxapi-mcp": "index.js"
+	},
+	"main": "index.js",
+	"files": [
+		"index.js",
+		"README.md"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"test": "node test.js"
+	},
+	"keywords": [
+		"mcp",
+		"model-context-protocol",
+		"buxapi",
+		"crypto",
+		"payments",
+		"usdc",
+		"stablecoin"
+	],
+	"license": "MIT",
+	"homepage": "https://buxapi.com/docs",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/buxapi-org/buxapi-mcp.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
