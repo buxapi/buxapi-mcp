@@ -36,7 +36,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto'
 import { createInterface } from 'node:readline'
 
-const VERSION = '1.4.0'
+const VERSION = '1.4.1'
 
 // Protocol versions this server knows how to speak. The client names one in
 // initialize; we echo it back when we know it, and otherwise answer with our
@@ -246,7 +246,7 @@ const TOOLS = [
 	{
 		name: 'list_deposits',
 		description:
-			'Deposits seen for this wallet, newest first, with status, the credited amount and the fees taken. Use credited_amount, not amount_raw: the network fee (network_fee_amount, the sweep cost, zero for plain native deposits) and the platform fee (fee_amount, taken on the amount after the network fee; 0.5% by default, the wallet rate is fee_bps in get_wallet) are already out of it. tx_hash_synthetic is true when tx_hash is a marker and not a real hash (native ETH and BNB only): build no explorer link then. A token deposit below about 1.2x the network fee stays uncredited until gas falls. Each row carries the receiving address, its address_label, and credited_usd_cents: what the credit was worth in USD cents at the moment it was made (null if no price was available then), the figure to credit a dollar balance with. Filter by status, chain or address, alone or together.',
+			'Deposits seen for this wallet, newest first, with status, the credited amount and the fees taken. Use credited_amount, not amount_raw: the network fee (network_fee_amount, the sweep cost; zero for native ETH and BNB, Bitcoin and Litecoin, about 0.00001 SOL for a SOL deposit) and the platform fee (fee_amount, taken on the amount after the network fee; 0.5% by default, the wallet rate is fee_bps in get_wallet) are already out of it. tx_hash_synthetic is true when tx_hash is a marker and not a real hash (native ETH and BNB only): build no explorer link then. A token deposit below about 1.2x the network fee stays uncredited until gas falls. Each row carries the receiving address, its address_label, and credited_usd_cents: what the credit was worth in USD cents at the moment it was made (null if no price was available then), the figure to credit a dollar balance with. Filter by status, chain or address, alone or together.',
 		inputSchema: {
 			type: 'object',
 			properties: {
